@@ -1,0 +1,17 @@
+{
+    "idf.pythonInstallPath": "/usr/bin/python3",
+    "files.associations": {
+        "tinyusb.h": "c",
+        "freertos.h": "c",
+        "array": "c",
+        "bitset": "c",
+        "string_view": "c",
+        "format": "c",
+        "initializer_list": "c",
+        "span": "c",
+        "regex": "c",
+        "system_error": "c",
+        "tinyusb_default_config.h": "c"
+    },
+    "C_Cpp.default.compilerPath": "/usr/bin/g++"
+}
